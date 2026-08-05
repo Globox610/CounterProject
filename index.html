@@ -1,0 +1,45 @@
+<html>
+
+<head>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="signs">
+            <div class="sign">
+                <h3>Home</h3>
+            </div>
+            <div class="sign">
+                <h3>Away</h3>
+            </div>
+        </div>
+        <div class="numberSquares">
+            <div class="numberSquare">
+                <h3 id="home" class="points">0</h3>
+            </div>
+            <div class="numberSquare">
+                <h3 id="away" class="points">0</h3>
+            </div>
+        </div>
+        <div class="buttons">
+            <div class="row">
+                <button class="button" onclick="addPoint(0)">+1</button>
+                <button class="button" onclick="addPoint(1)">+2</button>
+                <button class="button" onclick="addPoint(2)">+3</button>
+            </div>
+            <div class="row">
+                <button class="button" onclick="addPoint(3)">+1</button>
+                <button class="button" onclick="addPoint(4)">+2</button>
+                <button class="button" onclick="addPoint(5)">+3</button>
+            </div>
+        </div>
+        <div id="onlyButton">
+            <button id="resetButton" onclick="reset()">Reset</button>
+
+        </div>
+        <script src="index.js"></script>
+    </div>
+</body>
+
+</html>
